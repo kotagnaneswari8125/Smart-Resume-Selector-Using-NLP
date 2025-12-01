@@ -1,0 +1,77 @@
+
+
+
+
+
+PROFILE
+ 
+RajeshwariGR
+ǪUALITYASSURANCE TESTER
+ rajeshwari.gudihalli@gmail.com	 8073610366	 Bangalore -560076
+ 
+
+ 
+Dedicated and results-driven Test Engineer with 3.4 years of experience (2.5 years manual and 9 months automation) in software testing and quality assurance. Adept at designing test cases, conducting manual testing, and ensuring the delivery of high-quality products. Seeking a challenging role in adynamic organizationtocontributemyskillsandexpertisetoachieveexceptionalsoftwarequality.
+
+EXPERIENCE
+WorkingasaTestEngineerinEcoderspvtltd,Bangalorefrom2021totilldate.
+PROFESSIONALEXPERIENCE
+ Provensuccessinmanagingkeytechnicalprojects;identifyscopeoftestinganddeveloptestcases,achieve agreed project targets on time & quality.
+ ComprehensiveexperienceinManualTestingwithvarioustestingtechniqueslikeUsability,GUI,Functional Testing,Regression Testing,Smoke Testing and System Integration Testing.
+ ThoroughUnderstandingofSoftwareDevelopmentLifeCycle(SDLC),SoftwareTestingLifeCycle(STLC) and Bug Life Cycle (BLC).
+ InsightfulknowledgeofAgile(Scrum)methodologyandWaterfallmodels.
+ ExcellenceinwritingSQLqueriesandMONGODBqueriesandfetchingdata.  ExperienceintestingapplicationsonWINDOWSplatforms.
+ Knowledge and Experience in,Selenium Automation,Database testing automation,TestNG IdentifyIsolateandTrackBugsthroughouttesting.
+ Work Closely with Development and Product teams and chase down issues to resolution.
+ ReviewUserInterfacesforConsistencyandFunctionality.Actingasanescalationgatetoresolvecritical issues of the team members..
+ Proficient in grasping new technical concepts quickly and self-learning new tools.
+ A leader making significant contribution to the team and simultaneously striving for individual success. A fast learner with excellent analytical, logical, communication and organizational skills.
+TECHNICALSKILLS
+ManualTesting:Webapplication,Postman,waterfall,Agile,
+Automation Testing: Selenium,maven,Rest assured,Cucucmber,TestNG,Hybrid framework OperatingSystems:WINDOWS,
+TechnicalTools:JIRA,Git Languages : Java, SQL
+Database:Oracle,SQLServer,MONGODB
+PROJECTS
+Fcbuy_crm
+ProjectDomain:CRM
+Description:TheCRMimplementationprojectforFcbuyisaimedatenhancingcustomerinteractions, improvingoperationalefficiency,anddrivingbusinessgrowththroughthedeploymentofacomprehensive CRM system. This initiative seeks to centralize customer data, streamline processes, and empower teams with actionableinsightstodeliverpersonalizedexperiencesandfosterlong-termcustomerrelationships.
+Nearolife.in
+ProjectTitle:NEROLIFE.in
+ProjectDomain:Eventmangement
+Description::Createdaneventmanagementsystemfororganizingandmanagingevents.Implemented features such as event registration, ticketing, and attendee management.Integrated with Google Maps API for location-based services.
+:FemiQuizapp
+ProjectDomain:LMS(LearningManagementSystem)
+Description:Itisdesignedtosimplifytheexamadministrationprocessandprovideanefficientandsecure
+ 
+way to conduct exams remotely.The students should be able to practice questions on different subjects according to the curriculum.
+BIOKART.COM
+ProjectDomain:TaskManagementApplication
+Description:Designedandimplementedataskmanagementapplicationforinternaluse.Integratedrealtime updates using Web Sockets for seamless collaboration among team members.Implemented rolebased access controltomanageuserpermissionseffectively.
+SamhithaSoftware
+ProjectDomain:CompanyWebsite
+SanAshwa
+ProjectDomain:E-commerce
+Description:Collaboratedwithaclienttodevelopacustomizede-commerceplatformtailoredtotheir specific requirements.Implemented advanced features such as personalized product recommendations andordertracking.Ensuredseamlessintegrationwiththeclient'sexistingsystemsandthird-partyservices
+SandhuHerbals
+ProjectDomain:E-commerce
+Description: Implemented features such as product catalog,shopping cart,user authentication,and paymentgateway
+integration.Enhanceduserexperiencebyincorporatingresponsivedesignprinciples
+JOBRESPONSIBILITIESFORTHEPROJECTS	
+ IdentifiedTestscenarios,AutomateandexecuteTestcasesasperSoftwareRequirementsSpecifications  ReviewingBusinessrequirementdocumentsandpreparingtestcases,designingautomationscripts,
+ executing test scripts
+ PerformedDatadriventestingusingJava,Maven,SeleniumWebDriverandTestNG  UsedPageObjectmodeltoAutomateFunctionalandRegressionTesting
+ Developing an automation script to scrap data from a dynamic element with the help of selenium locators Developingorupdatingframeworksandwritearequiredmethodsforautomation
+ Writing SQL query and fetching the test data details based on the requirements
+ Developing a project structure and given the demo to functional team and clients
+ Participatingtheapplicationknowledgetransfer, planningandObservationdiscussionmeetings
+ Organizingthescriptsandpushing,pulling,mergingandcreatingarepositoryfortheprojectintheGitHub Preparingthetrackerandobservationsheetandmaintainthedetailsliketestcasestatus,
+ issues,challenges and behaviors
+ Maintainingthetestexecutionresults, datasheet, testcaseexecutiontrackerandobservationsheets
+CERTIFICATES	
+ 
+RoadmaptoTestAutomation byGUVI
+ 
+Roadmap to Effective AutomationFramework Selection by GUVI
+ 
+EDUCATION	
+B.E.fromBVBhoomareddicollegeofengineeringandtechnologyHubli.InAUTOMOBLIEEngineering stream.In2016

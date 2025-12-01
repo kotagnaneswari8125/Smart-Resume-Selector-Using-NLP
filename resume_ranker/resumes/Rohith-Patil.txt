@@ -1,0 +1,92 @@
+Rohith Patil
+SOFTWARE TEST ENGINEER
+irohithpatil@gmail.com	+918123741579	   19/04/1994
+
+PROFILE SUMMARY:
+ 
+Experienced Software Testing Professional with over 4+ years of expertise in test planning, execution, and automation. Proven track record in ensuring software quality,
+PROFESSIONAL SYNOPSIS:
+ 
+Having 4+ years of experience in Software Testing
+Good Knowledge Scrum Agile process.
+Performed Functional testing, Integration testing, and System testing.
+Well Experience in Writing Test Scenarios , Writing Test Cases using Test Case Design Techniques Performed Smoke testing and Adhoc testing.
+Experienced in executing the test cases. Reporting and tracking the defects using DDT. Performed Traceability Matrix.
+Strong knowledge in SDLC and STLC concepts. Strong knowledge on SQL database
+Good knowledge on MongoDB database Participated in Brainstorming meetings
+Participated in daily standup meetings for project status update.
+Implemented with OOPS concept like class, object, Inheritance, abstraction, Polymorphism & Encapsulation
+Expertise in Handling Mouse actions using Actions class, Synchronizations and Handling Dropdowns using Select class
+Developed automation framework for web based application Experience on open source framework like TESTNG
+Worked with Page Object Model [POM] Design Pattern with Framework Excellent in finding Dynamic elements using all type of locators
+written scripts for handling pop-ups and frames
+experience on design and developing automation framework web Automation using selenium
+Performed parallel, batch and group execution using TestNG.xml suite file
+Hands-on experience in writing Test cases for APIs and executed them manually using Postman Proficient in performing CRUD Operation Using Postman
+Knowledge of performance testing tools like jMeter
+PROFESSIONAL EXPERIENCE:
+ 
+Currently working as Software Test Engineer in E-Coders Technologies Pvt Ltd, Bangalore from April 2020 – till date
+TECHNICAL DETAILS:
+ 
+Languages: Java Automation tools: Selenium
+Project management tool: Jira API: Postman Tool
+Frameworks: TestNG , POM , Data Driven Test. Dependency tool: Maven
+Repository tool: GitHub
+PROJECTS
+ 
+Project Name: Femi Quiz App
+Project Domain: LMS(Learning Management System)
+Test Tools: Eclipse IDE, JIRA, Postman
+ 
+Description:
+It is designed to simplify the exam administration process and provide an efficient and secure way to conduct exams remotely. The students should be able to practice questions on different subjects according to the curriculum.
+Roles And Responsibilities
+Understanding the Client Requirements and functionality of the system.
+Part of writing test scenarios for assigned modules before starting with automation Participating in creating suite files for my project through TestNG and execute with Maven Configured suite files for parallel and grouping execution
+Converting manual test cases into Test scripts using selenium Performed smoke, Regression, functional Testing
+Interacted with the development team regarding issues Performed Request chaining in Postman.
+Involved in GitHub activities like import, commit, pull, push
+Project Name: Samhitha Software Project Domain: Digital Marketing Test Tools: Jira
+Description: The application for consulting offers advice, guidance, and IT solutions aimed at enhancing businesses' systems and achieving their objectives.
+Roles and Responsibilities
+Prepared Test Scenario and Test Cases for Smoke Testing, Functional Testing, End-to-End Testing, Adhoc Testing.
+Involved in Writing Scenarios and Test case
+Understanding the Functional Requirements and Clients Business Work Flow Involved in preparing Test Cases Execution Report and Traceability Matrix Report Involved in Brainstorming meeting.
+Involved in reviewing Test Cases of Team members.
+Involved in Test Execution across different phases of testing manually. Defect Logging
+Project Name - Nero Life
+Project Domain: Event Management
+Test Tools: Eclipse IDE, JIRA, Postman
+Description: Created an event management system for organizing and managing events.Implemented features such as event registration, ticketing, and attendee management.Integrated with Google Maps API for location-based services.
+Roles and Responsibilities
+Understanding the Client Requirements and functionality of the system.
+Part of writing test scenarios for assigned modules before starting with automation Participating in creating suite files for my project through TestNG and execute with Maven Configured suite files for parallel and grouping execution
+Converting manual test cases into Test scripts using selenium Performed smoke, Regression, functional Testing
+Interacted with the development team regarding issues Performed Request chaining in Postman.
+Involved in GitHub activities like import, commit, pull, push
+Project Name: SanAshwa (SanAshwa.com) Project Domain: E-commerce
+Test Tools: Eclipse IDE, JIRA, Postman
+Description:
+Partnered with stakeholders to design and deploy a tailored e-commerce solution, incorporating specialized features such as personalized customer interactions and streamlined payment processing, while ensuring smooth integration with existing infrastructure and external APIs.
+Role and Responsibilities
+Prepared Test Scenario and Test Cases for Smoke Testing, Component Testing, Integration Testing, End-to-End Testing, Adhoc Testing.
+Involved in Writing Scenarios and Test case by Applying Design case Technique. Understanding the Functional Requirements and Clients Business Work Flow Converting manual test cases into Test scripts using selenium
+Involved in preparing Test Cases Execution Report and Traceability Matrix Report
+ 
+Involved in reviewing Test Cases of Team members.
+Involved in Test Execution across different phases of testing manually. Defect Logging Using Tool
+Generating Reports and communicating the reports to the Test Lead
+Project Name: Biokart Application(www.biokart.com) Project Domain: Biotechnology Application
+Test Tools: JIRA
+Description: Designed and implemented a task management application for internal use. Integrated real-time updates using Web Sockets for seamless collaboration among team members. Implemented role-based access control to manage user permissions effectively.
+Roles and Responsibilities
+Prepared Test Scenario and Test Cases for Smoke Testing, Functional Testing, End-to-End Testing, Adhoc Testing.
+Involved in Writing Scenarios and Test case
+Understanding the Functional Requirements and Clients Business Work Flow Involved in preparing Test Cases Execution Report and Traceability Matrix Report Involved in Brainstorming meeting.
+Involved in reviewing Test Cases of Team members.
+Involved in Test Execution across different phases of testing manually. Defect Logging
+DECLARATION	
+I hereby declare that the above mentioned information is correct up to my knowledge and I bear the responsibility for the correctness of the above mentioned particulars.
+Rohith Patil
+Bangalore

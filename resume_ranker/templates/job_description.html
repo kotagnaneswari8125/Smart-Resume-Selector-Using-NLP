@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Description</title>
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+    />
+    <style>
+      body {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+      header,
+      footer {
+        background-color: #343a40;
+        color: white;
+        text-align: center;
+        padding: 1rem 0;
+      }
+      .container {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .btn-primary {
+        margin: 10px;
+        padding: 10px 20px;
+        font-size: 1.1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h2>Resume Ranker</h2>
+    </header>
+    <div class="container">
+      <h1 class="mt-5">Set Job Description</h1>
+      <form action="/job_description" method="post">
+        <div class="form-group">
+          <label for="job_description">Job Description:</label>
+          <textarea
+            class="form-control"
+            id="job_description"
+            name="job_description"
+            rows="5"
+          ></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Save</button>
+      </form>
+    </div>
+    <footer>
+      <p>&copy; 2024 Resume Ranker. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

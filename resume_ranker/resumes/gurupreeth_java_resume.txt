@@ -1,0 +1,85 @@
+Gurupreeth Singh  
+[Your Address]  
+[City, State, ZIP Code]  
+[Email Address]  
+[Phone Number]  
+[LinkedIn Profile]  
+
+---
+
+### **Professional Summary**
+Experienced Java Developer with over 5 years of expertise in developing, testing, and maintaining enterprise-level applications using Java, Spring Boot, Hibernate, and SQL. Proficient in back-end development and database management. Adept at collaborating with cross-functional teams to deliver robust, scalable, and efficient solutions.
+
+---
+
+### **Technical Skills**
+- **Languages:** Java, SQL, HTML, CSS, JavaScript
+- **Frameworks:** Spring Boot, Hibernate, JPA
+- **Databases:** MySQL, PostgreSQL, Oracle DB
+- **Tools:** Git, Maven, Jenkins, Docker
+- **Other:** RESTful APIs, Microservices, Agile/Scrum, Test-Driven Development (TDD)
+
+---
+
+### **Professional Experience**
+
+#### **Senior Java Developer**  
+**XYZ Tech Solutions**, City, State  
+*January 2021 – Present*
+
+- Designed and implemented microservices architecture for the company's flagship product, enhancing scalability and performance.
+- Developed RESTful APIs using Spring Boot, reducing data retrieval times by 30%.
+- Utilized Hibernate for ORM to ensure seamless integration with MySQL databases, improving data handling efficiency.
+- Conducted code reviews and mentored junior developers, promoting best practices and code quality.
+- Collaborated with front-end developers to integrate APIs and ensure smooth user experiences.
+- Led the migration of legacy systems to modern frameworks, resulting in a 25% increase in system reliability.
+
+#### **Java Developer**  
+**ABC Software Solutions**, City, State  
+*June 2017 – December 2020*
+
+- Developed and maintained web applications using Java, Spring Boot, and Hibernate, ensuring robust and efficient back-end functionality.
+- Created and optimized SQL queries for data retrieval and manipulation, improving application performance by 20%.
+- Implemented security protocols and best practices to protect sensitive data and maintain compliance with industry standards.
+- Participated in daily stand-ups and sprint planning sessions, contributing to the Agile development process.
+- Automated testing and deployment processes using Jenkins and Docker, reducing deployment times by 40%.
+
+---
+
+### **Education**
+**Bachelor of Science in Computer Science**  
+[University Name], City, State  
+*Graduated: May 2017*
+
+---
+
+### **Certifications**
+- **Oracle Certified Professional: Java SE 11 Developer**
+- **Spring Professional Certification**
+
+---
+
+### **Projects**
+
+#### **E-Commerce Platform**
+- Developed a comprehensive e-commerce platform using Java, Spring Boot, and Hibernate, supporting thousands of concurrent users.
+- Integrated third-party payment gateways and ensured secure transactions through robust encryption techniques.
+
+#### **Inventory Management System**
+- Built an inventory management system for a retail client, streamlining inventory tracking and order processing.
+- Implemented real-time data synchronization between the application and the database, enhancing operational efficiency.
+
+---
+
+### **Professional Development**
+- Attended workshops and webinars on advanced Java development, Spring Boot best practices, and database optimization techniques.
+- Regularly contributed to open-source projects, improving codebase quality and gaining insights into emerging technologies.
+
+---
+
+### **References**
+Available upon request.
+
+---
+
+Feel free to customize this resume with your specific details, achievements, and any additional information you deem necessary.

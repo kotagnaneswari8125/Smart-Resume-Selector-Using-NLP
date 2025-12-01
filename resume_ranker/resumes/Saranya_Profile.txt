@@ -1,0 +1,162 @@
+
+ 
+
+ Technical Skill
+	Agile Methodology
+	SDLC & STLC
+	JIRA
+	GitHub
+	Test Rail & Mantis Hub
+	IDE Eclipse
+	Selenium (Web Driver) 
+	Java
+	Python 
+	TestNG, POM, MAVEN, POI
+	Postman & SOAP IU
+	MySQL and MongoDB
+	Ms Word, Excel, PowerPoint
+
+
+	 Profile Summary
+ 	 Well Experience in Test Plan / Writing Test Scenarios / Writing Test Cases using Test Case Design Techniques
+ 	Performed Smoke testing, Functional testing, Integration testing, System testing, Ad-hoc testing and Usability Testing 
+ 	Involved in Scrum Meetings and Performed Traceability Matrix
+ 	Proven track record of identifying and resolving defects to ensure the highest quality of software products. Logged defect by using JIRA and Mantis Hub and interacting with development team to resolve issues
+ 	Implemented with OOPS concept like class, object, Inheritance, abstraction, Polymorphism & Encapsulation
+ 	Having good experience in handling Web Elements using Element Locators, Web Driver methods in Selenium& Handled windows elements using windows Inspect tool
+ 	Performed Hybrid framework, Data driven framework and Page Object Model Framework
+ 	Having good experience in handling Cucumber and BDD (Behavior-driven development) framework.
+ 	Experience in API Testing and exposure to tools like SOAPUI, Postman and Swagger
+ 	Understanding the basics of MongoDB, querying using (MQL) and Validating CRUD operation, data integrity, and transactional consistency
+ 	Proficiency in SQL (Structured Query Language) for querying SQL databases. This includes:
+1) Writing and optimizing SQL queries for data retrieval, insertion, updating 2) Understanding SQL functions, joins, subqueries, and aggregate functions
+ 	Knowledge on Mobile Testing (AndroidStudio)
+ 	Having basic knowledge on Python, Linux and Unix Commands
+	
+
+
+
+Soft Skills
+ 
+
+ Work Experience	
+
+
+Since Jan’2021: E-Coders Software Technology Pvt Ltd., Bangalore as a Quality Analyst 
+Project Handled:
+Project 1: (Current Project)
+Project Name: CRM (www.Shopyfy.in), CRM domain
+Test Tools: Eclipse IDE, JIRA, Postman, MongoDB
+Description:The CRM system is designed to streamline and enhance the interactions between a business and its customers. This project focuses on creating a robust and user-friendly platform to manage customer data, track customer interactions, support sales management, deliver actionable insights, and facilitate team communication.
+Roles and Responsibilities:
+ 	Design and execute test plans, test cases, and test strategies specific to web applications.
+ 	Conduct functional testing to ensure the app behaves as expected across different devices, operating systems, and screen sizes
+ 	Performed regression testing to identify and report any new bugs introduced during app updates
+ 	Performed Integration Testing, System Testing, Ad-hoc Testing and Smoke Testing, Regression Testing and Usability Testing
+ 	Prepared Traceability Matrix Report
+ 	Document Defects using JIRA and work with developers to troubleshoot issues
+ 	Developed frameworks and write a required method for automation
+ 	Writing MongoDB query and fetching the test data based on the requirements and used the MongoDB to run the back-end server and Client
+ 	Participated in application knowledge transfer, planning and Observation discussion meetings
+ 	Organizing the scripts and pushing the code to GitHub and pull the code when updated code pushed and I have involved in create a repository for project
+ 	Performed CRUD Operations by using Postman
+
+
+
+
+
+
+Project 2: 
+Project Name: Nero Life (www.nerolife.in), E-Commerce domain
+Test Tools: Eclipse IDE, JIRA, Postman, MongoDB
+Description: Created an event management system for organizing and managing events. Implemented
+features such as event registration, ticketing, and attendee management. Integrated with Google Maps API for location-based services.
+Roles and Responsibilities:
+ 	Identified Test scenarios, Automate and execute Test cases as per Software Requirements Specifications
+ 	Reviewing Business requirement documents and preparing test cases, designing automation scripts, executing test scripts
+ 	Involved in Test Plan/Writing Test Scenarios/Test Case by using JIRA
+ 	Performed Functional Testing, Integration Testing, System Testing, Ad-hoc Testing ,Smoke Testing, Regression Testing and Usability Testing
+ 	Involved preparing Traceability Matrix Report
+ 	Involved in Defect Logging and Tracking using JIRA
+ 	Developing an automation script to scrap data from a dynamic element with the help of selenium locators
+ 	Writing MongoDB query and fetching the test data based on the requirements and used the MongoDB to run the back-end server
+ 	Participated in application knowledge transfer, planning and Observation discussion meetings
+ 	Organizing the scripts and pushing the code to GitHub and pull the code when updated code pushed and I have involved in create a repository for project
+ 	Preparing the tracker and observation sheet and maintain the details like test case status, issues, challenges and behaviors
+ 	Performed CRUD Operations by using Postman
+
+Project 3:
+Project Name: Femi Quiz App, LMS (Learning Management System)
+Test Tools: Eclipse IDE, JIRA, MS-Excel 
+Description: It is designed to simplify the exam administration process and provide an efficient and secure way to conduct exams remotely. The students should be able to practice questions on different subjects according to thecurriculum.
+Roles and Responsibilities:
+ 	Understanding the Client Requirements and functionality of the application
+ 	Writing test scenarios and test case for assigned modules by using MS-Excel
+ 	Performed Functional and Non-Functional Testing
+ 	Logged and Tracked the defect by using JIRA
+ 	Designing automation scripts, executing test scripts, logging defects and follow up on the defects
+ 	Performed Data driven testing using Java, Maven, Selenium WebDriver and TestNG
+ 	Involved in GitHub activities like import, commit, pull, push
+
+
+
+Project 4:
+Project Name: My Settling (Digital Platform), Mobile Application
+Test Tools: JIRA, APPIUM
+Description: Developed this application to maintain the financial related documents. These documents serve as primary accounting records for small businesses, providing a chronological record of financial activities over time
+ Roles and Responsibilities:
+ 	Analyze the functional and non-functional requirements of the mobile application
+ 	Writing test scenarios and test case for assigned modules by using JIRA
+ 	Performed Functional Testing, Integration Testing, System Testing, and Smoke Testing, Regression Testing and Usability Testing
+ 	Proficient in using automation tools such as Appium& Selenium for automating test scripts
+ 	Identified elements using appium inspector & worked on emulator
+ 	Document the defects in Jira, providing detailed information to developers
+
+
+Project 5:
+Project Name: Biokart Application(www.biokart.com), Healthcare Technology / Medical Imaging and Diagnostics Domain
+Test Tools: JIRA
+Description: Provided a platform for medical imaging and diagnostics
+Roles and Responsibilities:
+ 	Review and analyze software requirements 
+ 	Create and execute test plan and test cases
+ 	Performed Functional Testing, Integration Testing, System Testing, and Smoke Testing, Regression Testing and Usability Testing
+ 	Identify, document and report defects
+ 	Collaborate with developer and resolve the issues
+ 	Ensure the final product meets the established quality standards
+
+      Project 6:
+Project Name: Samhitha Software(www.samhithasoftware.com), Consulting Firm domain
+Test Tools: JIRA
+Description: Application developed for consulting involves providing a advice, guidance, and solutions related to information technology to help businesses, improve their IT systems and achieve their goals
+
+
+
+
+
+
+Roles and Responsibilities:
+ 	Developed and executed comprehensive test plans and test cases for functional, regression, integration, and acceptance testing phases
+ 	Conducted exploratory testing to identify critical defects and improve overall test coverage
+ 	Collaborated closely with cross-functional teams including developers, business analysts, and project
+ 	Utilized JIRA for defect tracking, test case management, and project management
+ 	Analyzing the Results and continuously in touch with development team
+
+
+ 	Education
+
+ 	Diploma in Information Technology from PGP Polytechnic College,Namakkal
+Passed Out :2009 (First Class with Honor)
+
+ 	Completed SDET Course atQspiders – Bangalore
+
+
+
+
+
+Declaration
+I hereby declare that the information furnished above is true to the best of my knowledge.
+
+P.Saranya
+
+

@@ -1,0 +1,98 @@
+ 
+
+ rkm8890@gmail.com	 7899672200	 Rajajinagar, Bangalore.
+
+PROFESSIONALOVERVIEW
+ 
+Experienced software testing specialist with 3+ years of proficiency in test planning,execution,and automation, consistentlyensuringhighsoftwarequalitystandards.
+CAREEROVERVIEW
+ 
+ HandsonExperienceinSmokeTesting,FunctionalTesting,IntegrationTesting,SystemTesting,RegressionTesting, AdhocTesting
+ ExpertiseknowledgeinwritingandreviewingtheTestCases  Preparing Traceability matrix report
+ WorkedonDefectTrackingtoolJIRA
+ KnowledgeonRDBMSconceptslikejoins,sub-queries  Strong knowledge on SQL database
+ GoodknowledgeonMongoDBdatabase
+ ExpertiseinHandlingMouseactionsusingActionsclass,HandlingDropdownsusingSelectclass  Developed automation framework for web based application
+ ProficientinperformingCRUDOperationUsingPostman  Knowledge on Python
+ AnexcellentcommitmentanddedicatedtowardsworkMotivatedtoachievethegoalsetbyorganization
+PROFESSIONALEXPERIENCE
+ 
+CurrentlyworkingasSoftwareTestEngineer(QA)inE-CodersTechnologies,Bangalore. From Feb-2021 to Till Date.
+TECHNICALSPECIFICATIONS
+ 
+Automationtools:Selenium. Languages: Java , Python.
+Repositorytool:GitHub.
+Frameworks: TestNG , POM , Data Driven Test. Project management tool: Like Jira.
+API:PostmanTool. OS:Windows.
+PROJECTS
+ 
+ProjectName:FemiQuizApp
+ProjectDomain:LMS(LearningManagementSystem).
+TestTools:EclipseIDE,JIRA,Postman.
+Description: It is designed to simplify the exam administration process and provide an efficient and secure way to conductexamsremotely.Thestudentsshouldbeabletopracticequestionsondifferentsubjectsaccordingtothe curriculum.
+Rolesand Responsibilities
+Understanding the Client Requirements and functionality of the system Partofwritingtestscenariosandtestcasesforassignedmodules
+ParticipatingincreatingsuitefilesformyprojectthroughTestNGandexecutewithMaven Configuredsuitefilesforparallelandgroupingexecution
+Converting manual test cases into Test scripts using selenium Performed Smoke, Regression, Functional Testing
+Interactedwiththedevelopmentteamregardingissues PerformedRequestchaininginPostman
+InvolvedinGitHubactivitieslikeimport,commit,pull,push
+
+ProjectName:Shopyfy. Project Domain: CRM.
+Test Tools:JIRA,Eclipse IDE.
+Description : The CRM (Customer Relationship Management) project aims to develop a comprehensive and robust software solution that manages a company's interactions with current and potential customers.This system is designed to streamline processes, enhance customer satisfaction, and increase profitability by managing sales, marketing, customer support, and other essential business functions in an integrated manner.
+Rolesand Responsibilities
+PreparedTestScenarioandTestCasesforSmokeTesting,FunctionalTesting,End-to-EndTesting,AdhocTesting Involved in Writing Scenarios and Test cases
+Understanding the Functional Requirements and Clients Business Work Flow InvolvedinpreparingTestCasesExecutionReportandTraceabilityMatrixReport Involved in Brainstorming meeting
+InvolvedinreviewingTestCasesofTeammembers
+InvolvedinTestExecutionacrossdifferentphasesoftestingmanually. InvolvedinDefectLoggingandTrackingbyusingJIRA.
+ 
+ProjectName:SamhithaSoftware Project Domain:DigitalMarketing Test Tools: Jira
+Description: The application for consulting offers advice,guidance,and IT solutions aimed at enhancing businesses'systemsandachievingtheirobjectives.
+Rolesand Responsibilities
+PreparedTestScenarioandTestCasesforSmokeTesting,FunctionalTesting,End-to-EndTesting,AdhocTesting. Involved in Writing Scenarios and Test cases.
+Understanding the Functional Requirements and Clients Business Work Flow. InvolvedinpreparingTestCasesExecutionReportandTraceabilityMatrixReport. Involved in Brainstorming meeting.
+InvolvedinreviewingTestCasesofTeammembers.
+InvolvedinTestExecutionacrossdifferentphasesoftestingmanually. InvolvedinDefectLoggingandTrackingbyusingJIRA.
+ProjectName:NeroLife
+ProjectDomain:EventManagement
+TestTools:EclipseIDE,JIRA,Postman
+Description: Created an event management system for organizing and managing events.Implemented features such as eventregistration,ticketing,andattendeemanagement.IntegratedwithGoogleMaps
+APIforlocation-basedservices.
+Rolesand Responsibilities
+Understanding the Client Requirements and functionality of the system Partofwritingtestscenariosandtestcasesforassignedmodules
+ParticipatingincreatingsuitefilesformyprojectthroughTestNGandexecutewithMaven Configuredsuitefilesforparallelandgroupingexecution
+Converting manual test cases into Test scripts using selenium Performed Smoke, Regression, Functional Testing
+Interactedwiththedevelopmentteamregardingissues PerformedRequestchaininginPostman
+InvolvedinGitHubactivitieslikeimport,commit,pull,push
+ProjectName:SanAshwa(SanAshwa.com) Project Domain: E-commerce
+TestTools:EclipseIDE,JIRA,Postman
+Description:
+Partnered with stakeholders to design and deploy a tailored e-commerce solution,incorporating specialized features such as personalized customer interactions and streamlined payment processing, while ensuring smooth integration withexistinginfrastructureandexternalAPIs.
+RoleandResponsibilities
+PreparedTestScenarioandTestCasesforSmokeTesting,ComponentTesting,IntegrationTesting,End-to-End Testing,Adhoc Testing
+InvolvedinWritingScenariosandTestcase
+UnderstandingtheFunctionalRequirementsandClientsBusinessWorkFlow ConvertingmanualtestcasesintoTestscriptsusingselenium
+InvolvedinpreparingTestCasesExecutionReportandTraceabilityMatrixReport Involved in reviewing Test Cases of Team members
+InvolvedinTestExecutionacrossdifferentphasesoftestingmanually. InvolvedinDefectLoggingandTrackingbyusingJIRA
+ProjectName:BiokartApplication(www.biokart.com) Project Domain: Biotechnology Application
+TestTools:JIRA
+Description:Designedandimplementedataskmanagementapplicationforinternaluse.Integratedreal-timeupdates usingWebSocketsforseamlesscollaborationamongteammembers.Implemented
+role-basedaccesscontroltomanageuserpermissionseffectively.
+Rolesand Responsibilities
+PreparedTestScenarioandTestCasesforSmokeTesting,FunctionalTesting,End-to-EndTesting,AdhocTesting Involved in Writing Scenarios and Test cases
+Understanding the Functional Requirements and Clients Business Work Flow InvolvedinpreparingTestCasesExecutionReportandTraceabilityMatrixReport Involved in Brainstorming meeting
+InvolvedinreviewingTestCasesofTeammembers
+InvolvedinTestExecutionacrossdifferentphasesoftestingmanually InvolvedinDefectLoggingandTrackingbyusingJIRA
+EDUCATION
+ 
+Degree:BachelorOfEngineering(Civil)
+College:SLNCOLLEGEOFENGINEERING,RAICHUR.
+Yop:2018
+ 
+DECLARATION
+ 
+Iherebydeclarethattheaboveinformationfurnishedistruetothebestofmyknowledgeand belief.
+
+
+RAVIKUMARM
+DATE,	/	/	

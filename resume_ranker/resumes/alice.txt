@@ -1,0 +1,66 @@
+ Resume 1:
+
+Alice Johnson  
+123 Elm Street  
+Springfield, IL 62701  
+alice.johnson@example.com  
+(555) 1234567  
+
+
+
+ Professional Summary
+Java Developer with 4 years of experience in developing robust web applications using Java, Spring Boot, and Hibernate. Proficient in backend development, RESTful APIs, and database management.
+
+
+
+ Technical Skills
+ Languages: Java, SQL, JavaScript, HTML, CSS
+ Frameworks: Spring Boot, Hibernate, Struts
+ Databases: MySQL, PostgreSQL
+ Tools: Git, Maven, Jenkins, Docker
+ Other: RESTful APIs, Microservices, Agile/Scrum
+
+
+
+ Professional Experience
+
+ Java Developer  
+Tech Innovators, Springfield, IL  
+March 2020 – Present
+
+ Developed and maintained web applications using Java, Spring Boot, and Hibernate.
+ Created RESTful APIs for clientserver communication.
+ Utilized Docker for containerization of applications, improving deployment efficiency.
+ Collaborated with frontend developers to integrate APIs.
+
+ Junior Java Developer  
+Software Solutions Inc., Springfield, IL  
+June 2018 – February 2020
+
+ Assisted in the development of web applications using Java and Struts.
+ Wrote SQL queries for data manipulation and retrieval.
+ Participated in code reviews and provided constructive feedback.
+
+
+
+ Education
+Bachelor of Science in Computer Science  
+University of Illinois, Springfield, IL  
+Graduated: May 2018
+
+
+
+ Certifications
+ Oracle Certified Professional: Java SE 8 Programmer
+
+
+
+ Projects
+ ECommerce Platform: Developed a comprehensive platform using Java, Spring Boot, and Hibernate.
+ Inventory Management System: Built a system for tracking inventory and orders.
+
+
+
+ References
+Available upon request.
+
